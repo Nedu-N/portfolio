@@ -107,6 +107,13 @@ dialog#lb::backdrop{background:rgba(0,0,0,.88)}
 .phone-link{display:block;text-decoration:none;color:inherit}
 .vc{font-weight:600;text-decoration:underline;display:inline-block;margin-top:4px}
 .phone-link:focus-visible .phone{outline:2px solid var(--red-hi);outline-offset:4px}
+.card{overflow:hidden}
+.thumb{position:relative;overflow:hidden;margin:-26px -26px 10px;aspect-ratio:16/9;display:grid;place-content:center;text-align:center;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));isolation:isolate}
+.thumb::before{content:"";position:absolute;inset:-10%;z-index:-1;background:var(--p);opacity:.55;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.card:hover .thumb::before{transform:scale(1.12) rotate(2deg)}
+.thumb b{font-weight:800;font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-.02em;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.thumb small{display:block;margin-top:8px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
+.thumb.tt b{text-shadow:-2px -2px 0 #25f4ee,2px 2px 0 #fe2c55}
 /* tools */
 .marquee{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;margin-bottom:40px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{display:flex;gap:46px;width:max-content;animation:mq 34s linear infinite;font-weight:800;font-size:clamp(1.6rem,4vw,2.6rem)}
@@ -171,10 +178,12 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:.8rem;opacity:.
 <section id="projects"><div class="wrap">
 <h2 class="rv">Projects</h2>
 <div class="proj rv">
-<a class="card" href="https://www.canva.com/design/DAHbpW2Sh88/XUJDYQ0r8sk2eutBwPZ0xw/view" target="_blank" rel="noopener"><h3>DStv social media plan</h3><p>Content calendar and platform strategy.</p><span class="go">View plan</span></a>
-<a class="card" href="https://www.canva.com/design/DAHbpTPcYm0/V3qJU7yl79Niwha0DVSEpQ/view" target="_blank" rel="noopener"><h3>TikTok social media plan</h3><p>Creator campaign built around a weekly remix challenge.</p><span class="go">View plan</span></a>
-<a class="card" href="https://www.canva.com/design/DAHbpU1oIz4/ReLJDMQ3IlNHjfbGPK5nPA/view" target="_blank" rel="noopener"><h3>Snackwave product launch</h3><p>Launch plan for a new multigrain snack range.</p><span class="go">View plan</span></a>
-<a class="card" href="https://www.canva.com/design/DAHbpTN_QcE/_6mCAxtHGjJltsQIGaGfTA/view" target="_blank" rel="noopener"><h3>M-KOPA SEO audit</h3><p>Technical and on-page audit with recommended fixes.</p><span class="go">View audit</span></a>
+<a class="card" href="https://www.canva.com/design/DAHbpW2Sh88/XUJDYQ0r8sk2eutBwPZ0xw/view" target="_blank" rel="noopener"><div class="thumb" aria-hidden="true" style="--a:#0a4fc4;--b:#4fd3ea;--p:radial-gradient(circle at 30% 125%,transparent 38%,rgba(255,255,255,.55) 39% 42%,transparent 43%),radial-gradient(circle at 30% 125%,transparent 54%,rgba(255,255,255,.4) 55% 57%,transparent 58%)"><b>DStv</b><small>Social media plan</small></div><h3>DStv social media plan</h3><p>Content calendar and platform strategy.</p><span class="go">View plan</span></a>
+<a class="card" href="https://www.canva.com/design/DAHbpTPcYm0/V3qJU7yl79Niwha0DVSEpQ/view" target="_blank" rel="noopener"><div class="thumb tt" aria-hidden="true" style="--a:#0c0c0c;--b:#1b1b1f;--p:repeating-linear-gradient(90deg,transparent 0 18px,rgba(37,244,238,.35) 18px 20px),repeating-linear-gradient(0deg,transparent 0 18px,rgba(254,44,85,.3) 18px 20px)"><b>TikTok</b><small>Social media plan</small></div><h3>TikTok social media plan</h3><p>Creator campaign built around a weekly remix challenge.</p><span class="go">View plan</span></a>
+<a class="card" href="https://www.canva.com/design/DAHbpU1oIz4/ReLJDMQ3IlNHjfbGPK5nPA/view" target="_blank" rel="noopener"><div class="thumb" aria-hidden="true" style="--a:#2f7d2a;--b:#a6d23c;--p:repeating-radial-gradient(circle at 50% 170%,transparent 0 14px,rgba(255,255,255,.6) 14px 16px)"><b>Snackwave</b><small>Product launch</small></div><h3>Snackwave product launch</h3><p>Launch plan for a new multigrain snack range.</p><span class="go">View plan</span></a>
+<a class="card" href="https://www.canva.com/design/DAHbpTN_QcE/_6mCAxtHGjJltsQIGaGfTA/view" target="_blank" rel="noopener"><div class="thumb" aria-hidden="true" style="--a:#2a9d3a;--b:#0f5f2a;--p:linear-gradient(#fff,#fff) 12% 100%/10% 38% no-repeat,linear-gradient(#fff,#fff) 32% 100%/10% 58% no-repeat,linear-gradient(#fff,#fff) 52% 100%/10% 46% no-repeat,linear-gradient(#fff,#fff) 72% 100%/10% 78% no-repeat"><b>M-KOPA</b><small>SEO audit</small></div><h3>M-KOPA SEO audit</h3><p>Technical and on-page audit with recommended fixes.</p><span class="go">View audit</span></a>
+<a class="card" href="projects/wonderbuild-strategy.pdf" target="_blank" rel="noopener"><div class="thumb" aria-hidden="true" style="--a:#b5532a;--b:#6e3118;--p:linear-gradient(rgba(0,0,0,.5) 2px,transparent 2px) 0 0/100% 22px,linear-gradient(90deg,rgba(0,0,0,.5) 2px,transparent 2px) 0 0/44px 22px"><b>Wonderbuild</b><small>Marketing strategy</small></div><h3>Wonderbuild Interlocking Bricks</h3><p>90-day digital strategy for a Ghanaian brick maker: audit, personas, competitors, brand relaunch and lead plan, aiming for 300 bookings and 10 orders.</p><span class="go">View strategy</span></a>
+<a class="card" href="projects/christopher-john-rogers-strategy.pdf" target="_blank" rel="noopener"><div class="thumb" aria-hidden="true" style="--a:#111;--b:#3a1240;--p:radial-gradient(circle,#ff5a36 5px,transparent 6px) 0 0/26px 26px,radial-gradient(circle,#f3d400 4px,transparent 5px) 13px 13px/26px 26px"><b>Christopher John Rogers</b><small>Collection 017 launch</small></div><h3>Christopher John Rogers</h3><p>90-day launch strategy for Collection 017: persona, website audit, social, paid Instagram, PR, email and SEO, building to early access.</p><p><b>Group project. My role:</b> I led the SEO and email sections.</p><span class="go">View strategy</span></a>
 </div>
 <h3 class="rv" style="font-size:1.8rem;margin-top:70px">Email marketing campaigns</h3>
 <div class="phones rv">
