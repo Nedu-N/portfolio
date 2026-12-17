@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Odowuike Chinedu | Digital Marketer</title>
+<script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Pixelify+Sans:wght@500&family=Mr+Dafoe&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050505;--cream:#dec9b4;--red:#a90f14;--red-hi:#d01a20;--ink:#050505;--line:rgba(222,201,180,.35);--moss:#2e4440;
+:root{--bg:#050505;--cream:#dec9b4;--red:#a90f14;--red-hi:#d01a20;--ink:#050505;--line:rgba(222,201,180,.35);--moss:#2e4440;--nav:rgba(5,5,5,.88);--ph1:#0c0c0c;--ph2:#111;
 color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}
@@ -19,7 +20,7 @@ h1,h2,h3{margin:0;font-weight:800;line-height:.95;letter-spacing:-.02em}
 h2{font-size:clamp(2.4rem,7vw,5rem);margin-bottom:1.5rem}
 section{padding:90px 0;border-top:1px solid var(--line)}
 p{max-width:62ch}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(5,5,5,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:22px;align-items:center;overflow-x:auto;white-space:nowrap;height:56px;font-size:.85rem}
 nav a{text-decoration:none;position:relative;padding:4px 0}
 nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--red-hi);transform:scaleX(0);transform-origin:left;transition:transform .3s}
@@ -43,7 +44,7 @@ nav .brand{font-family:"Mr Dafoe",cursive;font-size:1.5rem;color:var(--red-hi);m
 .cta:hover{background:var(--red-hi);transform:translateY(-3px)}
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
-.photo{overflow:hidden;padding:0!important;aspect-ratio:4/5;border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:rgba(222,201,180,.6);background:repeating-linear-gradient(135deg,#0c0c0c 0 14px,#111 14px 28px);font-size:.85rem}
+.photo{overflow:hidden;padding:0!important;aspect-ratio:4/5;border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:rgba(222,201,180,.6);background:repeating-linear-gradient(135deg,var(--ph1) 0 14px,var(--ph2) 14px 28px);font-size:.85rem}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;filter:contrast(1.03);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.photo:hover img{transform:scale(1.04)}.script{font-family:"Mr Dafoe",cursive;color:var(--red-hi);font-size:2.2rem;margin:14px 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
 .chips li{border:1px solid var(--line);padding:6px 16px;border-radius:99px;font-size:.85rem;transition:background .25s,color .25s,border-color .25s}
@@ -114,6 +115,17 @@ dialog#lb::backdrop{background:rgba(0,0,0,.88)}
 .thumb b{font-weight:800;font-size:clamp(1.5rem,3.4vw,2rem);letter-spacing:-.02em;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .thumb small{display:block;margin-top:8px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.92}
 .thumb.tt b{text-shadow:-2px -2px 0 #25f4ee,2px 2px 0 #fe2c55}
+html{background:var(--bg)}
+.dots{color:var(--cream)}
+.cta,#lbx{color:#f6efe6}
+.shot span{color:#f3e6d6}
+:root[data-theme="light"]{--bg:#f6efe6;--cream:#1d1611;--red:#a90f14;--red-hi:#b1121a;--ink:#f6efe6;--line:rgba(29,22,17,.28);--moss:#e8dccb;--nav:rgba(246,239,230,.92);--ph1:#ece1d2;--ph2:#e4d7c5;color-scheme:light}
+:root[data-theme="light"] .dots{opacity:.35}
+#theme{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--cream);display:grid;place-items:center;cursor:pointer;padding:0;transition:transform .3s,background .3s,color .3s}
+#theme:hover{transform:rotate(25deg);background:var(--cream);color:var(--bg)}
+#theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:root[data-theme="light"] .i-sun,:root:not([data-theme="light"]) .i-moon{display:none}
+html.tx *,html.tx *::before,html.tx *::after{transition:background-color .45s,color .45s,border-color .45s!important}
 /* tools */
 .marquee{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;margin-bottom:40px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{display:flex;gap:46px;width:max-content;animation:mq 34s linear infinite;font-weight:800;font-size:clamp(1.6rem,4vw,2.6rem)}
@@ -138,6 +150,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:.8rem;opacity:.
 <nav><div class="wrap">
 <a class="brand" href="#top">Odowuike</a>
 <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#tools">Tools</a><a href="#contact">Contact</a>
+<button id="theme" type="button" aria-label="Switch to light mode"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -231,7 +244,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);font-size:.8rem;opacity:.
 // dotted spiral
 (function(){var s=document.getElementById('dots'),h='',n=0;
 for(var r=8;r<98;r+=6){var c=Math.round(r*.9),sz=Math.max(.7,r/38);
-for(var i=0;i<c;i++){var a=i/c*Math.PI*2+r*.2;h+='<circle cx="'+(Math.cos(a)*r).toFixed(1)+'" cy="'+(Math.sin(a)*r).toFixed(1)+'" r="'+sz.toFixed(2)+'" fill="#dec9b4" opacity="'+(r>60?.95:.6)+'"/>';}}
+for(var i=0;i<c;i++){var a=i/c*Math.PI*2+r*.2;h+='<circle cx="'+(Math.cos(a)*r).toFixed(1)+'" cy="'+(Math.sin(a)*r).toFixed(1)+'" r="'+sz.toFixed(2)+'" fill="currentColor" opacity="'+(r>60?.95:.6)+'"/>';}}
 s.innerHTML=h;})();
 // typewriter
 (function(){var t='DIGITAL MARKETER',el=document.getElementById('typed'),i=0;
@@ -247,6 +260,11 @@ document.getElementById('track').innerHTML=h;})();
 document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){var m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.showModal()})});
 document.getElementById('lbx').addEventListener('click',function(){d.close()});
 d.addEventListener('click',function(e){if(e.target===d)d.close()});})();
+// theme toggle
+(function(){var r=document.documentElement,b=document.getElementById('theme');if(!b)return;
+function lab(){var l=r.getAttribute('data-theme')==='light';b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode')}
+lab();
+b.addEventListener('click',function(){var n=r.getAttribute('data-theme')==='light'?'dark':'light';r.classList.add('tx');r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}lab();setTimeout(function(){r.classList.remove('tx')},500)});})();
 // reveal on scroll
 (function(){var els=document.querySelectorAll('.rv');
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
